@@ -1,0 +1,5 @@
+# Only the packages needed to run the local Streamlit app.
+numpy
+tensorflow
+streamlit
+pillow
