@@ -71,5 +71,3 @@ Confusion matrices (rows = actual class, columns = predicted class; order: bird,
 
 MobileNetV2 performed better on this test split. This result describes the supplied dataset split and does not guarantee performance on every new image. The best checkpoints, comparison table, confusion-matrix image, and training logs are saved in Drive.
 
-## Video checklist
-Use `docs/video_script.md` as the narration outline. Show the dataset folder structure, data checks, training progress, test metrics, confusion matrices, and the Streamlit app demo.
